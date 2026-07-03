@@ -2,7 +2,7 @@
 #pragma once
 
 const int   W = 800;
-const int   H = 600;//window size
+const int   H = 600;
 const float GRAVITY = 0.4f;
 const float GROUND_Y = 550.f;
 const float NET_X = 390.f;
