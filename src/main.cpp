@@ -82,7 +82,7 @@ int main() {
            
             if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::W) && p1.onGround) {
                 p1.vel.y = P_JUMP;     // P_JUMP = -12
-                p1.onGround = false;      // double-jumP PREVENTION
+                p1.onGround = false;    
             }
 
             // P2 controls: Left arrow=left, Right arrow=right, Up arrow=jump
