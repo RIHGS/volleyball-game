@@ -1,6 +1,6 @@
 ﻿
 #include <SFML/Graphics.hpp>  
-#include <SFML/Window.hpp>    // keyboard input ra window events ko lagi
+#include <SFML/Window.hpp> 
 #include <cmath>              
 #include <string>             
 
