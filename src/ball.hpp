@@ -10,7 +10,7 @@ struct Ball {
     sf::CircleShape shape;  
     sf::Vector2f vel;       
 
-    // BALL OBJECT , VEL PARAMETERS
+    // BALL OBJECT,VEL PARAMETERS
     Ball() : vel(3.f, -5.f) {
         shape.setRadius(BALL_RADIUS);
         shape.setOrigin({ BALL_RADIUS, BALL_RADIUS });
@@ -24,7 +24,7 @@ struct Ball {
         vel = { (x < 400 ? 3.f : -3.f), -6.f };  // serve direction decide gardaichau
     }
 
-    // ── harek frame ma call huncha - gravity ra wall bounce handle garcha ──
+    // harek frame ma call huncha -gravity ra wall bounce handle garcha
     void update() {
         vel.y += GRAVITY * 0.6f;  // ball player bhanda halka khascha
         shape.move(vel);
